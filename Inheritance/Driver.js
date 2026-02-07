@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var Shape_1 = require("./Shape");
+var Circle_1 = require("./Circle");
+var Reactangle_1 = require("./Reactangle");
+var shape = new Shape_1.Shape(19, 2);
+console.log(shape.getInfo());
+var circle = new Circle_1.Circle(1, 2, 3);
+console.log(circle.getInfo());
+var reactangle = new Reactangle_1.Reactangle(3, 4, 1, 1);
+console.log(reactangle.getInfo());

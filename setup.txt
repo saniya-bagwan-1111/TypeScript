@@ -1,0 +1,13 @@
+*****To see OR Check your current execution policy
+Get-ExecutionPolicy -List
+*****To Enable scripts temporarily:
+
+powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+
+*****Revert back to default:
+
+powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Restricted
+OR
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy undefined
